@@ -2,7 +2,7 @@
 
 A working prototype of the noREA real estate platform: homes listed by their owners for a flat $799 fee instead of a 5 to 6% agent commission.
 
-**Live demo:** https://saivishalc1.github.io/norea-app/
+**Live demo:** https://keres-support.github.io/norea-app/
 
 ## What it does
 
