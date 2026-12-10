@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>noREA App</title>
+<meta name="claude:search" content="A working prototype of the noREA real estate app, where owners list homes for a flat $799 fee instead of an agent commission. Switch between a buyer and a seller account to browse photo listings on a map, book showings on a synced calendar, make and answer offers, list a home with photo editing and an AI-drafted description, track leads and deals, find closing professionals and open support tickets. White and lavender with a violet accent and large property photography. Also called a for-sale-by-owner marketplace demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top" id="top"><div class="tb"><a class="logo" href="#home"><span>noREA</span></a></div></header>
+<div class="frame">
+  <aside class="side" id="side" aria-label="Workspace navigation"></aside>
+  <div class="main">
+    <main id="app"><section class="hero"><div class="hero-in"><h1>Redefining The Modern Home.</h1><p class="lede">Loading the noREA app.</p></div></section></main>
+    <footer class="foot" id="foot">
+      <div class="footgrid">
+        <div class="stack" style="gap:10px"><b class="fbrand">noREA</b><p class="small muted" style="max-width:32ch">Homes listed by their owners for a flat $799. No 5 to 6% commission, no middleman, every party on one platform.</p></div>
+        <div><h5>Experience</h5><a href="#search">Buy a home</a><a href="#new-listing">List a home</a><a href="#insights">Market insights</a></div>
+        <div><h5>Network</h5><a href="#marketplace">Advisors</a><a href="#support">Support</a></div>
+        <div><h5>Demo</h5><button class="linkbtn" data-a="reset">Reset demo data</button></div>
+      </div>
+      <p class="small muted footnote">noREA prototype. Listings, people, firms, statistics and rates are sample data for a fictional metro. No payments are collected.</p>
+    </footer>
+  </div>
+</div>
+<div id="modal"></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="core.js"></script>
+<script src="buyer.js"></script>
+<script src="shared.js"></script>
+<script src="seller.js"></script>
+<script>N.boot();</script>
+</body>
+</html>
